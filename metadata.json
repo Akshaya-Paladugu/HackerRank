@@ -1,0 +1,6 @@
+{
+  "name": "CAMPAIGNIQ",
+  "description": "Autonomous Marketing Campaign Intelligence & Budget Optimization Agent with real tool execution, constraint validation, and automated evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
